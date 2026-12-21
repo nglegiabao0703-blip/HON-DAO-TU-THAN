@@ -1,0 +1,17 @@
+{
+  "keyboard": {
+    "frames": 6696,
+    "seconds": 110.59,
+    "average_fps": 60.55,
+    "p95_ms": 17.5,
+    "status": "OK"
+  },
+  "camera": {
+    "frames": 0,
+    "status": "INSUFFICIENT DATA"
+  },
+  "scan": {
+    "frames": 0,
+    "status": "INSUFFICIENT DATA"
+  }
+}
